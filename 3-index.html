@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Raizy Delight's</title>
+<meta name="description" content="Raizy Delight's: parve and dairy cakes and pastries. Choose your cakes and send your order by email.">
+<meta name="theme-color" content="#FBF5EC">
+<link rel="icon" type="image/png" href="logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="style.css">
+<script>
+(function(){try{if(localStorage.getItem("rd-ok")!=="1")document.documentElement.classList.add("locked")}catch(e){document.documentElement.classList.add("locked")}})();
+</script>
+<style>
+html.locked body>*:not(#gate){display:none!important}
+#gate{display:none}
+html.locked #gate{position:fixed;inset:0;z-index:5000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#F8EEE6;padding:24px}
+#gate img{width:84px;height:auto}
+#gate input{width:min(260px,80vw);font:600 22px/1 system-ui,sans-serif;text-align:center;letter-spacing:.3em;padding:14px;border:1.5px solid #D4AF7C;border-radius:14px;background:#fff;color:#432713;box-sizing:border-box}
+#gate button{width:min(260px,80vw);font:600 17px/1 system-ui,sans-serif;padding:15px;border:0;border-radius:14px;background:#5B3A1E;color:#fff}
+#gate .err{color:#a33;font:500 14px system-ui,sans-serif;min-height:18px}
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <img src="logo-mark.png" alt="">
+  <input id="gate-code" type="password" inputmode="numeric" autocomplete="off" maxlength="12" aria-label="Code" placeholder="Code">
+  <div class="err" id="gate-err"></div>
+  <button type="button" id="gate-go">Enter</button>
+</div>
+<script>
+(function(){
+var H="2234e49aae8ae2fc9c2b778a305b49b7162baf60bbdcebc69aaf978b6f7bb9de";
+async function sha(t){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")}
+async function go(){var v=document.getElementById("gate-code").value.trim();if(await sha("raizy|"+v)===H){try{localStorage.setItem("rd-ok","1")}catch(e){}location.reload()}else{document.getElementById("gate-err").textContent="Wrong code";document.getElementById("gate-code").value=""}}
+document.getElementById("gate-go").addEventListener("click",go);
+document.getElementById("gate-code").addEventListener("keydown",function(e){if(e.key==="Enter")go()});
+})();
+</script>
+
+<div id="splash" aria-hidden="true">
+  <div class="splash-inner">
+    <img src="logo-mark.png" alt="" class="splash-logo">
+    <div class="splash-words">
+      <span class="w1">Raizy</span>
+      <span class="w2">Delight's</span>
+      <span class="w3">Raizy Delight's</span>
+    </div>
+  </div>
+</div>
+
+<a class="skip" href="#lists">Skip to the cakes</a>
+
+<header class="site-header" id="top">
+  <div class="wrap hdr">
+    <nav class="nav" aria-label="Main">
+      <a href="#parve" data-go="parve">Parve</a>
+      <a href="#dairy" data-go="dairy">Dairy</a>
+      <a href="#price-lists">Price lists</a>
+      <a href="#how">How to order</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+    </button>
+    <a class="logo" href="#top" aria-label="Raizy Delight's home">
+      <img src="logo-wide-clear.png" alt="Raizy Delight's" width="903" height="214">
+    </a>
+    <div class="hdr-right">
+      <button id="order-btn" class="btn btn-primary btn-sm" type="button">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Zm4 0V6.5a3 3 0 0 1 6 0V8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>
+        <span class="label">Your order</span> <span id="order-count">0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+    <div class="wrap">
+      <a href="#parve" data-go="parve">Parve</a>
+      <a href="#dairy" data-go="dairy">Dairy</a>
+      <a href="#price-lists">Price lists</a>
+      <a href="#how">How to order</a>
+    </div>
+  </nav>
+</header>
+
+<section class="wrap hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <h1 id="hero-title">Parve &amp; dairy cakes and pastries.</h1>
+    <p class="lead">Tarts, logs, mousses, cookies and cheesecakes. Choose your cakes here and send your order by email.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#lists">Start your order</a>
+      <a class="btn btn-outline" href="#price-lists">Download price lists</a>
+    </div>
+    <ul class="favs" id="favs" aria-label="Favorites" data-keys="parve-0,parve-6,dairy-19"></ul>
+    <p class="hero-note">Parve and dairy lists. Orders go by email, straight from your basket.</p>
+  </div>
+  <div class="hero-stage" id="hero-stage" role="button" tabindex="0" aria-label="Our cakes: tap to choose"></div>
+</section>
+
+<main id="main">
+  <section class="section products" id="lists" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="products-title">Our cakes</h2>
+        <p>Tap any cake to choose how many. Your basket is saved as you go, and the order is sent by email.</p>
+      </div>
+      <nav class="tabs" aria-label="Lists">
+        <button class="tab active" data-list="parve" type="button">Parve</button>
+        <button class="tab" data-list="dairy" type="button">Dairy</button>
+      </nav>
+      <section id="parve" class="list active" aria-label="Parve list">
+        <h2 class="list-title">Parve List</h2>
+        <div class="grid" id="grid-parve"></div>
+      </section>
+      <section id="dairy" class="list" aria-label="Dairy list">
+        <h2 class="list-title">Dairy List</h2>
+        <div class="grid" id="grid-dairy"></div>
+      </section>
+    </div>
+  </section>
+
+  <section class="section alt" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="how-title">How ordering works</h2></div>
+      <ol class="steps">
+        <li class="step-item"><div class="step-n">1</div><h3>Choose your cakes</h3><p>Tap a cake, pick how many and add it to your basket. Switch between the parve and dairy lists any time.</p></li>
+        <li class="step-item"><div class="step-n">2</div><h3>Check your basket</h3><p>Open "Your order" to change quantities, add your name and any request of your own.</p></li>
+        <li class="step-item"><div class="step-n">3</div><h3>Send it by email</h3><p>Your email app opens with the whole order filled in. Tap Send and it reaches us.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band section" id="price-lists" aria-labelledby="pl-title">
+    <div class="wrap band-grid">
+      <figure class="band-photo"><img src="parve-p2-0.jpg" alt="S'mores Tart"></figure>
+      <div>
+        <h2 id="pl-title">Price lists</h2>
+        <p>Prefer the full lists on paper? Download the parve and dairy price lists as PDFs to keep or share.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="parve-list.pdf" download>Parve list (PDF)</a>
+          <a class="btn btn-ghost-light" href="dairy-list.pdf" download>Dairy list (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="logo-mark.png" alt="" class="footer-logo">
+        <div class="footer-word">Raizy Delight's</div>
+        <p class="tag">Parve &amp; dairy cakes and pastries.</p>
+      </div>
+      <div class="col">
+        <h2>Cakes</h2>
+        <ul><li><a href="#parve" data-go="parve">Parve list</a></li><li><a href="#dairy" data-go="dairy">Dairy list</a></li></ul>
+      </div>
+      <div class="col">
+        <h2>Price lists</h2>
+        <ul><li><a href="parve-list.pdf" download>Parve (PDF)</a></li><li><a href="dairy-list.pdf" download>Dairy (PDF)</a></li></ul>
+      </div>
+      <div class="col">
+        <h2>Ordering</h2>
+        <ul><li><a href="#how">How to order</a></li><li><a href="#lists">Start your order</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>&copy; Raizy Delight's</span><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
+}
+</script>
+</body>
+</html>
