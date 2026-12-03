@@ -1,4 +1,4 @@
-const CACHE = 'raizy-v3';
+const CACHE = 'raizy-v4';
 const CORE = [
   './', 'index.html', 'style.css', 'app.js',
   'logo-mark.png', 'logo-wide-clear.png', 'floral-edge.png',
