@@ -46,7 +46,7 @@ const PHOTO = {
 };
 
 const toneOf = item => (item.img && TONE[item.img.replace(/\.jpg$/, "")]) || "butter";
-const showPrice = p => (/^\d+(,\d+)?$/.test(p.trim()) ? "€ " + p.trim() : p);
+const showPrice = p => (/^\d+(,\d+)?$/.test(p.trim()) ? "€ " + p.trim() : p.replace(/^(\d+\s*pcs)\s+(\d+,\d+)$/, "$1 € $2"));
 const showPriceH = p => showPrice(p).replaceAll("€", '<span class="eur">€</span>');
 
 const PARVE = [
@@ -342,6 +342,7 @@ function unlockPage() {
 }
 function openOverlay(sheet) {
   lastFocused=document.activeElement;
+  document.getElementById("toast")?.classList.remove("show");
   itemSheet.hidden=sheet!==itemSheet;
   basketSheet.hidden=sheet!==basketSheet;
   overlayRoot.hidden=false;

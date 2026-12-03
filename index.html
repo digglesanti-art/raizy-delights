@@ -15,8 +15,36 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="stylesheet" href="style.css">
+<script>
+(function(){try{if(localStorage.getItem("rd-ok")!=="1")document.documentElement.classList.add("locked")}catch(e){document.documentElement.classList.add("locked")}})();
+</script>
+<style>
+html.locked body>*:not(#gate){display:none!important}
+#gate{display:none}
+html.locked #gate{position:fixed;inset:0;z-index:5000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#F8EEE6;padding:24px}
+#gate img{width:84px;height:auto}
+#gate input{width:min(260px,80vw);font:600 22px/1 system-ui,sans-serif;text-align:center;letter-spacing:.3em;padding:14px;border:1.5px solid #D4AF7C;border-radius:14px;background:#fff;color:#432713;box-sizing:border-box}
+#gate button{width:min(260px,80vw);font:600 17px/1 system-ui,sans-serif;padding:15px;border:0;border-radius:14px;background:#5B3A1E;color:#fff}
+#gate .err{color:#a33;font:500 14px system-ui,sans-serif;min-height:18px}
+</style>
 </head>
 <body>
+
+<div id="gate">
+  <img src="logo-mark.png" alt="">
+  <input id="gate-code" type="password" inputmode="numeric" autocomplete="off" maxlength="12" aria-label="Code" placeholder="Code">
+  <div class="err" id="gate-err"></div>
+  <button type="button" id="gate-go">Enter</button>
+</div>
+<script>
+(function(){
+var H="2234e49aae8ae2fc9c2b778a305b49b7162baf60bbdcebc69aaf978b6f7bb9de";
+async function sha(t){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")}
+async function go(){var v=document.getElementById("gate-code").value.trim();if(await sha("raizy|"+v)===H){try{localStorage.setItem("rd-ok","1")}catch(e){}location.reload()}else{document.getElementById("gate-err").textContent="Wrong code";document.getElementById("gate-code").value=""}}
+document.getElementById("gate-go").addEventListener("click",go);
+document.getElementById("gate-code").addEventListener("keydown",function(e){if(e.key==="Enter")go()});
+})();
+</script>
 
 <div id="splash" aria-hidden="true">
   <div class="splash-inner">
