@@ -177,3 +177,24 @@ body{font-family:'DM Sans',Arial,sans-serif}
 .sheet-title{font:700 22px 'Playfair Display',serif}
 .sheet-note,.sheet-pack,.b-price,.b-notice{font-family:'DM Sans',sans-serif}
 .b-line{border-color:var(--border)}
+
+/* ---- Pass 3: price lists echo the hero: full-width photo, dark overlay, text and pills on top ---- */
+.band{position:relative;isolation:isolate;overflow:hidden;padding:0;min-height:560px;background:#2a1f0e;display:flex;align-items:flex-end}
+.band>.wrap{width:100%;max-width:none;padding:0;margin:0}
+.band-grid{display:block}
+.band-photo{position:absolute;inset:0;z-index:0;margin:0;border:0;border-radius:0;box-shadow:none}
+.band-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.band-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(35,25,10,.15),rgba(35,25,10,.82))}
+.band-grid>div{position:relative;z-index:2;padding:240px 22px 32px;color:#fff}
+.band h2{font:700 38px/1.1 'Playfair Display',serif;color:#fff}
+.band h2::before{display:none}
+.band p{font:400 16px/1.55 'DM Sans',sans-serif;color:#F7EEDC;margin:12px 0 20px}
+.band .btn-light{background:#8A6B36;border-color:#8A6B36;color:#fff}
+.band .btn-ghost-light{background:transparent;border:2px solid #fff;color:#fff}
+@media (min-width:701px){
+  .band{min-height:620px}
+  .band-grid>div{max-width:var(--page-width);margin:0 auto;padding:300px 24px 48px;box-sizing:content-box}
+  .band h2{font-size:50px}
+  .band p{max-width:560px}
+}
+.lead{font-family:'DM Sans',sans-serif}
