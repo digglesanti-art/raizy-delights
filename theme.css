@@ -234,3 +234,6 @@ body{font-family:'DM Sans',Arial,sans-serif}
 .footer-word{font:600 22px 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.1em}
 @media (min-width:701px){.hero-text h1,.band h2{font-size:52px}.hero-text,.band-grid>div{text-align:center}.hero-text h1,.lead{margin-inline:auto}}
 .add-btn{letter-spacing:.06em;font-size:11px;padding:0 12px;white-space:nowrap;gap:3px}
+
+/* ---- Pass 6: soft cake photo behind the cake list ---- */
+.section.products{background:linear-gradient(rgba(250,246,238,.78),rgba(250,246,238,.84)),url("images/photo/parve-p2-1.jpg") center top/cover no-repeat}
