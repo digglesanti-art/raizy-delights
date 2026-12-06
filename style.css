@@ -857,3 +857,22 @@ html { overflow-x: clip; }
 /* v5.5 PATCH: one consistent font per price string - card price fully in the sans body font (approved look), sheet price fully in the serif heading font */
 .card-price { font-family: var(--body-font); }
 .sheet-price .eur { font-family: var(--heading-font); }
+
+
+
+/* v6 intro animation + copy button */
+#splash{transition:opacity .45s ease;cursor:pointer;overflow:hidden}
+#splash.out{opacity:0;pointer-events:none}
+#splash::before{content:"";position:absolute;width:140vmax;height:140vmax;left:50%;top:50%;margin:-70vmax 0 0 -70vmax;background:conic-gradient(from 0deg,#FBF5EC,#F6DCCB,#FBF5EC,#F3E2C4,#FBF5EC);opacity:.8;animation:rd-spin 3s linear infinite}
+.splash-inner{position:relative;z-index:1}
+.splash-logo{width:96px;animation:rd-pop .9s cubic-bezier(.2,1.4,.4,1) both}
+.splash-words{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:14px}
+.splash-words .w1,.splash-words .w2{display:block;font-weight:700;letter-spacing:.04em;opacity:0;animation:rd-rise .7s cubic-bezier(.2,.9,.3,1) forwards}
+.splash-words .w1{font-size:44px;animation-delay:.5s}
+.splash-words .w2{font-size:34px;font-style:italic;animation-delay:.85s}
+@keyframes rd-spin{to{transform:rotate(360deg)}}
+@keyframes rd-pop{0%{transform:scale(.2) rotate(-25deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes rd-rise{0%{transform:translateY(26px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){#splash::before,.splash-logo,.splash-words .w1,.splash-words .w2{animation:none;opacity:1}}
+.sheet-footer{display:flex;flex-direction:column;gap:8px}
+.sheet-footer .secondary{width:100%;padding:13px;border:1.5px solid #D4AF7C;border-radius:14px;background:#fff;color:#5B3A1E;font-weight:600;font-size:16px;font-family:inherit;cursor:pointer}
