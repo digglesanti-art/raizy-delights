@@ -1,0 +1,157 @@
+/* Design options for Raizy Delight's home page (mockups only, not linked from index.html).
+   Use by adding class opt-a .. opt-e to <html>. Needs the extra Google Fonts from the preview. */
+
+/* Option A: Heritage Viennese */
+html.opt-a {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#FAF6EE}
+.site-header{background:#FAF6EE;border-bottom:1px solid #A8874F}
+.hero{padding-block:26px 34px}
+.hero-text h1{font:500 40px/1.12 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.07em;color:#A8874F;text-align:center;max-width:none}
+.lead{text-align:center;font:500 19px/1.45 'Cormorant Garamond',serif;color:#3B2A1A;max-width:none}
+.actions{justify-content:center}
+.btn{border-radius:0;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:600}
+.btn-primary{background:#A8874F;border-color:#A8874F}
+.btn-outline{border-color:#A8874F;color:#8A6B36;background:transparent}
+.hero-stage{border-radius:0;padding:0;border:1px solid #A8874F;background:none;box-shadow:none}
+.hero-stage *{border-radius:0}
+.tab{border-radius:0;text-transform:uppercase;letter-spacing:.16em;font:500 12px 'Montserrat',sans-serif;background:transparent;border:1px solid #A8874F;color:#8A6B36}
+.tab.active{background:#A8874F;color:#fff}
+.card{border-radius:0;border:1px solid #E2D4B8;box-shadow:none;background:#FFFDF8}
+.card-name{font:500 20px 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.05em}
+.card-price{font:600 18px 'Cormorant Garamond',serif;color:#8A6B36}
+#basket-bar{border-radius:0;background:#A8874F;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+}
+
+/* Option B: Modern minimal */
+html.opt-b {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#FBF9F6}
+.site-header{background:#FBF9F6;border:0}
+.hero{padding-block:8px 30px;gap:18px}
+.hero-stage{order:-1}
+.hero-text h1{font:400 56px/.98 'Cormorant Garamond',serif;letter-spacing:-1.5px;color:#2A1B12;text-align:left;max-width:none}
+.lead{font:400 19px/1.5 'Cormorant Garamond',serif;color:#6B4A3A;max-width:none}
+.actions{justify-content:flex-start}
+.actions .btn{flex:0 0 auto}
+.btn{border-radius:3px;font-size:14px;letter-spacing:.02em;min-height:50px;padding-inline:26px}
+.btn-primary{background:#9C5B3E;border-color:#9C5B3E}
+.btn-outline{background:transparent;border-color:#C9B3A5;color:#6B4A3A}
+.hero-stage{border-radius:12px;padding:0;border:0;background:none;box-shadow:none;aspect-ratio:4/5}
+.hs-slide{inset:0}.hero-stage *{border-radius:12px}
+.tabs{justify-content:flex-start;border-bottom:1px solid #E7DCD3}
+.tab{background:none;border:0;border-radius:0;font:500 22px 'Cormorant Garamond',serif;color:#9A8576;padding:8px 4px;margin-right:22px}
+.tab.active{color:#2A1B12;border-bottom:2px solid #9C5B3E;background:none}
+.card{border:0;box-shadow:none;background:none;border-radius:10px}
+.card-photo{border-radius:10px;overflow:hidden}
+.card-name{font:500 21px 'Cormorant Garamond',serif;color:#2A1B12}
+.card-price{font:500 18px 'Cormorant Garamond',serif;color:#9C5B3E}
+.add-btn{border:0;color:#9C5B3E;text-decoration:underline}
+#basket-bar{border-radius:4px;background:#9C5B3E}
+}
+
+/* Option C: Bold bakery pop */
+html.opt-c {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#FFF1DC}
+.site-header{background:#FFF1DC;border-bottom:3px solid #111}
+.hero{padding-block:22px 28px}
+.hero-text h1{font:400 46px/.96 'Archivo Black',sans-serif;text-transform:uppercase;color:#111;letter-spacing:-.5px;max-width:none}
+.lead{font:600 15px/1.45 'Montserrat',sans-serif;color:#111;max-width:none}
+.btn{border-radius:0;border:3px solid #111;box-shadow:4px 4px 0 #111;text-transform:uppercase;font-weight:700;letter-spacing:.04em;color:#111}
+.btn-primary{background:#FF5FA2;border-color:#111;color:#111}
+.btn-outline{background:#fff;border-color:#111;color:#111}
+.hero-stage{border-radius:0;border:3px solid #111;box-shadow:7px 7px 0 #111;padding:0;background:#FFD1E3}
+.hero-stage *{border-radius:0}
+.tabs{gap:10px}
+.tab{border-radius:0;border:3px solid #111;background:#fff;color:#111;font:400 16px 'Archivo Black',sans-serif;text-transform:uppercase;box-shadow:3px 3px 0 #111}
+.tab.active{background:#FF5FA2;color:#111}
+.card{border-radius:0;border:3px solid #111;box-shadow:5px 5px 0 #111;background:#fff}
+.card-photo,.card-photo *{border-radius:0}
+.card-name{font:400 17px/1.15 'Archivo Black',sans-serif;text-transform:uppercase;color:#111}
+.card-price{font:400 17px 'Archivo Black',sans-serif;color:#E0357F}
+.add-btn{border-bottom:3px solid #FF5FA2;color:#111;font-weight:700}
+#basket-bar{border-radius:0;border:3px solid #111;background:#FF5FA2;color:#111;box-shadow:4px 4px 0 #111;font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:14px}
+}
+
+/* Option D: Navy deli */
+html.opt-d {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#F5EBDD;color:#1A2A8C}
+.site-header::before{content:"Baked fresh, parve and dairy";display:block;background:#A0120C;color:#fff;font:700 12px 'Courier Prime',monospace;text-align:center;padding:8px;letter-spacing:.12em;text-transform:uppercase}
+.site-header{background:#F5EBDD;border:0}
+.hero{padding-block:18px 28px;gap:18px}
+.hero-stage{order:-1}
+.hero-text h1{font:600 34px/1.12 'Poppins',sans-serif;color:#1A2A8C;text-align:center;letter-spacing:-.5px;max-width:none}
+.lead{font:400 16px/1.55 'Poppins',sans-serif;color:#1A2A8C;text-align:center;max-width:none}
+.actions{flex-direction:column}
+.actions .btn{width:100%;flex:none}
+.btn{border-radius:6px;text-transform:uppercase;font:600 14px 'Poppins',sans-serif;letter-spacing:.04em;min-height:54px}
+.btn-primary{background:#1A2A8C;border-color:#1A2A8C}
+.btn-outline{background:transparent;border:2px solid #1A2A8C;color:#1A2A8C}
+.hero-stage{border-radius:10px;padding:0;border:1.5px solid #1A2A8C;background:none;box-shadow:none}
+.hero-stage *{border-radius:9px}
+.tab{border-radius:6px;border:2px solid #1A2A8C;background:transparent;color:#1A2A8C;font:600 14px 'Poppins',sans-serif;text-transform:uppercase}
+.tab.active{background:#1A2A8C;color:#F5EBDD}
+.card{border-radius:10px;border:1.5px solid #1A2A8C;box-shadow:none;background:#FBF4EA}
+.card-name{font:600 16px/1.2 'Poppins',sans-serif;color:#1A2A8C}
+.card-price{font:600 16px 'Poppins',sans-serif;color:#A0120C}
+.add-btn{color:#1A2A8C;border-bottom-color:#1A2A8C}
+.card-note{color:#4A55A8}
+#basket-bar{border-radius:8px;background:#A0120C;font:600 14px 'Poppins',sans-serif;text-transform:uppercase}
+}
+
+/* Option E: Rustic artisan */
+html.opt-e {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#E8D9BF;color:#3A2515}
+.site-header{background:#E8D9BF;border-bottom:2px dashed #3A2515}
+.hero{padding-block:22px 34px;gap:26px}
+.hero-text h1{font:700 58px/.95 'Caveat',cursive;color:#3A2515;text-align:center;max-width:none;letter-spacing:0}
+.lead{font:400 15px/1.55 'Courier Prime',monospace;color:#3A2515;text-align:center;max-width:none}
+.actions{justify-content:center}
+.btn{border-radius:3px;font:700 14px 'Courier Prime',monospace;text-transform:uppercase;letter-spacing:.06em}
+.btn-primary{background:#3A2515;border-color:#3A2515}
+.btn-outline{background:transparent;border:2px dashed #3A2515;color:#3A2515}
+.hero-stage{background:#fff;padding:10px 10px 38px;border-radius:2px;box-shadow:0 8px 20px rgba(58,37,21,.28);transform:rotate(-1.6deg);border:0;aspect-ratio:auto;height:300px}
+.hs-slide{inset:10px 10px 38px}
+.hero-stage *{border-radius:0}
+.tab{border-radius:3px;border:2px dashed #3A2515;background:transparent;color:#3A2515;font:700 15px 'Courier Prime',monospace;text-transform:uppercase}
+.tab.active{background:#3A2515;color:#E8D9BF;border-style:solid}
+.card{border-radius:3px;border:2px dashed #7A5A3A;background:#F4E9D3;box-shadow:none}
+.card-name{font:700 22px/1 'Caveat',cursive;color:#3A2515}
+.card-price{font:700 19px 'Courier Prime',monospace;color:#8A3B12}
+.card-note{font-family:'Courier Prime',monospace}
+.add-btn{color:#3A2515;border-bottom:2px solid #3A2515}
+#basket-bar{border-radius:3px;background:#3A2515;font:700 14px 'Courier Prime',monospace;text-transform:uppercase}
+}
