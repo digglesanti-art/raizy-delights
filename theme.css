@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+/* Raizy Delight's: photo-hero layout with ivory and antique gold colours.
+   Loaded after style.css. Layout and content are unchanged. */
+:root{
+  --brown:#8A6B36; --brown-dark:#5E4724; --brown-light:#8A6B36;
+  --gold:#A8874F; --gold-light:#E2D4B8;
+  --cream:#FAF6EE; --cream-light:#FFFDF8; --blush:#F3EAD8;
+  --taupe:#7A6A55; --border:#E2D4B8;
+  --ink:#3B2A1A;
+  --shadow-card:0 2px 10px rgba(90,65,25,.10);
+  --shadow-card-hover:0 6px 18px rgba(90,65,25,.16);
+  --shadow-sheet:0 -12px 45px rgba(50,35,15,.20);
+}
+body{background:#FAF6EE;color:var(--ink)}
+body::before,body::after{display:none!important}
+
+/* Header */
+.site-header{background:#FAF6EE;border-bottom:1px solid var(--gold-light)}
+.site-header::before{content:"Parve & dairy cakes and pastries";display:block;background:#8A6B36;color:#FAF1DC;font:italic 600 13px 'Playfair Display',serif;text-align:center;padding:7px 10px;letter-spacing:.08em}
+.site-header::after{display:none!important}
+.nav a{color:var(--ink)}
+.menu-btn{color:var(--ink)}
+
+/* Buttons */
+.btn{border-radius:40px;font:700 14px 'Montserrat',sans-serif}
+.btn-primary{background:#8A6B36;border-color:#8A6B36;color:#fff}
+.btn-primary:hover{background:#5E4724;border-color:#5E4724}
+.btn-sm{border-radius:40px}
+.btn-outline{background:transparent;border:2px solid #fff;color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.btn-light{background:#FAF6EE;border-color:#FAF6EE;color:#5E4724}
+.btn-ghost-light{border-color:rgba(255,255,255,.75)}
+
+/* Hero: photo full width, text over it */
+.hero{display:block;position:relative;width:100%;max-width:none;margin:0;padding:0;min-height:580px;overflow:hidden;isolation:isolate;gap:0}
+.hero::before{background:none!important}
+.hero::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+.hero-stage{position:absolute;inset:0;z-index:0;width:100%;height:100%;aspect-ratio:auto;max-height:none;padding:0;border:0;border-radius:0;box-shadow:none;background:#3a2c18}
+.hero-stage::after{content:"";position:absolute;inset:0;z-index:9;pointer-events:none;background:linear-gradient(180deg,rgba(35,25,10,.12),rgba(35,25,10,.80))}
+.hs-slide{inset:0;border-radius:0}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots,.hs-caption,.hs-cap{display:none!important}
+.hs-cake{width:100%;height:100%;object-fit:cover;padding:0;border-radius:0}
+.hero-text{position:relative;z-index:10;max-width:none;padding:240px 22px 32px;color:#fff}
+.hero-text h1{font:700 38px/1.1 'Playfair Display',serif;color:#fff;letter-spacing:0;max-width:none}
+.hero-text h1::after{display:none!important}
+.lead{font:400 16px/1.55 'Montserrat',sans-serif;color:#F7EEDC;max-width:none;margin:12px 0 20px}
+@media (min-width:701px){
+  .hero{min-height:620px}
+  .hero-text{max-width:var(--page-width);margin:0 auto;padding:300px 24px 48px;box-sizing:content-box}
+  .hero-text h1{font-size:50px;max-width:640px}
+  .lead{max-width:560px}
+}
+
+/* Tabs */
+.tabs{gap:8px}
+.tab{border-radius:40px;border:1.5px solid #8A6B36;background:transparent;color:#8A6B36;font:700 14px 'Montserrat',sans-serif}
+.tab:hover{background:#8A6B36;color:#fff;border-color:#8A6B36}
+.tab.active{background:#8A6B36;color:#fff;border-color:#8A6B36;box-shadow:none}
+
+/* Cards */
+.card{border-radius:14px;border:0;background:#fff;box-shadow:var(--shadow-card)}
+.card:hover{border:0}
+.card-name{font:700 17px/1.2 'Playfair Display',serif;color:var(--ink)}
+.card-price{font:600 15px 'Montserrat',sans-serif;color:#8A6B36}
+.card-note{color:var(--taupe)}
+.add-btn{color:#8A6B36;border-color:#A8874F;font-weight:700}
+.custom{background:#fff;border:1px solid var(--border);border-radius:14px}
+.custom h3{color:var(--ink)}
+
+/* How it works */
+.section.alt{background:#F3EAD8;border-block:1px solid var(--border)}
+.sec-head h2,.section h2{color:var(--ink);font-family:'Playfair Display',serif;font-weight:700}
+.step-item{background:#fff;border:0;border-radius:14px}
+.step-n{background:#8A6B36}
+.step-item h3{color:var(--ink);font-weight:700}
+
+/* Price lists band */
+.band{background:#8A6B36}
+.band h2{color:#fff;font-weight:700}
+.band p{color:rgba(255,255,255,.88)}
+.band-photo{border-radius:14px;border:0}
+
+/* Footer */
+.site-footer{background:#F3EAD8;border-top:1px solid var(--border)}
+.footer-word,.col h2,.foot-bottom a{color:var(--ink)}
+.col a:hover{color:#8A6B36}
+
+/* Sheets: cake sheet and basket */
+.backdrop{background:rgba(35,25,10,.45)}
+.sheet{background:#FFFDF8;color:var(--ink);border:1px solid var(--gold-light);border-radius:24px}
+.sheet-title,.sheet-name,.b-name,.b-total,.qty{color:var(--ink)}
+.sheet-title,.sheet-name,.b-name{font-family:'Playfair Display',serif;font-weight:700}
+.sheet-price{color:#8A6B36}
+.step{border-color:#A8874F;color:#8A6B36;background:#fff}
+.step:active{background:#F3EAD8}
+.primary{background:#8A6B36;border-radius:40px;font-family:'Montserrat',sans-serif}
+.primary:active{background:#5E4724}
+.sheet-footer .secondary{border:2px solid #8A6B36;border-radius:40px;background:transparent;color:#8A6B36;font-family:'Montserrat',sans-serif;font-weight:700}
+.b-name-input,.b-request{border-color:var(--gold-light);background:#fff;color:var(--ink)}
+.b-total-line{color:#8A6B36}
+#basket-bar{background:#8A6B36;border-radius:40px;border:0;font-family:'Montserrat',sans-serif;font-weight:700;box-shadow:0 8px 22px rgba(70,50,15,.28)}
+#basket-bar:active{background:#5E4724}
+#toast{background:#3B2A1A;color:#FAF1DC}
+
+/* Intro animation */
+#splash{background:#FAF6EE;color:var(--ink)}
+#splash::before{background:conic-gradient(from 0deg,#FAF6EE,#EFE2C4,#FAF6EE,#F3EAD8,#FAF6EE)}
+.splash-words{color:#8A6B36}
+.splash-words .w1,.splash-words .w2{color:#8A6B36}
+
+/* Code screen */
+#gate{background:#FAF6EE!important}
+
+/* ---- Pass 2: match the reference bakery's page style (general style only) ---- */
+:root{--body-font:'DM Sans','Montserrat',Arial,sans-serif}
+body{font-family:'DM Sans',Arial,sans-serif}
+.btn,.tab,#basket-bar,.primary,.sheet-footer .secondary,.card-price{font-family:'DM Sans',Arial,sans-serif}
+.site-header{position:sticky;top:0;background:rgba(250,246,238,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+
+/* Section headings: small gold label, big bold serif title */
+.section.products > .wrap > .sec-head{display:block!important;margin:0 0 20px}
+.section.products{padding-top:44px;padding-bottom:56px}
+.sec-head h2,.section h2{font:700 32px/1.15 'Playfair Display',serif;color:var(--ink);letter-spacing:0}
+.sec-head h2::before{display:block;margin-bottom:10px;color:#8A6B36;font:700 12px 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase}
+#products-title::before{content:"Our selection"}
+#how-title::before{content:"Step by step"}
+.sec-head p{color:var(--taupe);font:400 15px/1.6 'DM Sans',sans-serif;max-width:none}
+
+/* Cards: white, thin border, rounded, serif title, soft text */
+.section.products .grid{gap:14px;align-items:stretch}
+.card{display:flex;flex-direction:column}
+.card-body{flex:1;display:flex;flex-direction:column}
+.card-actions{margin-top:auto;padding-top:6px}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:none;padding:8px}
+.card:hover{border:1px solid var(--gold);box-shadow:none}
+.card-photo{border-radius:8px}
+.card-body{padding:10px 4px 6px}
+.card-name{font:700 18px/1.2 'Playfair Display',serif;color:var(--ink)}
+.card-price{font:600 15px 'DM Sans',sans-serif;color:#8A6B36}
+.card-note{font:400 13px/1.5 'DM Sans',sans-serif;color:var(--taupe)}
+.add-btn{gap:4px;display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 16px;border:1.5px solid #8A6B36;border-radius:40px;color:#8A6B36;background:transparent;font:700 13px 'DM Sans',sans-serif;text-decoration:none}
+.custom{border-radius:12px;padding:22px;background:#fff}
+.custom h3{font:700 22px 'Playfair Display',serif}
+
+/* How it works: bordered cards like the reference */
+.section.alt{background:#FAF6EE;border-block:1px solid var(--border);padding-block:56px}
+.step-item{background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:none;padding:22px}
+.step-item h3{font:700 21px 'Playfair Display',serif}
+.step-item p{font:400 14px/1.7 'DM Sans',sans-serif;color:var(--taupe)}
+.step-n{width:38px;height:38px;font:700 16px 'Playfair Display',serif}
+
+/* Price lists: solid gold band, big serif heading */
+.band{padding-block:56px;background:#8A6B36}
+.band h2{font:700 32px/1.15 'Playfair Display',serif;color:#fff}
+.band h2::before{color:#F3E3BE}
+.band p{font:400 15px/1.7 'DM Sans',sans-serif;color:rgba(255,255,255,.9)}
+.band-photo{border-radius:12px;border:1px solid rgba(255,255,255,.35);box-shadow:none}
+.band .actions{margin-top:20px}
+
+/* Footer: centered like the reference */
+.site-footer{background:#FAF6EE;text-align:center;padding:48px 0 22px}
+.foot{display:block}
+.foot>div:first-child{margin-bottom:26px}
+.footer-logo{margin:0 auto 10px;width:56px}
+.footer-word{font:700 22px 'Playfair Display',serif;color:var(--ink)}
+.tag{color:var(--taupe);font:400 14px 'DM Sans',sans-serif}
+.foot .col{margin:0 0 22px}
+.col h2{font:700 12px 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8A6B36;margin:0 0 10px}
+.col h2::before{display:none}
+.col a{font:500 15px 'DM Sans',sans-serif;color:var(--ink)}
+.foot-bottom{justify-content:center;flex-direction:column;gap:6px;border-top:1px solid var(--border);padding-top:18px;color:var(--taupe);font:400 13px 'DM Sans',sans-serif}
+.foot-bottom a{color:#8A6B36;font-weight:600}
+
+/* Sheets */
+.sheet-photo{border-radius:12px}
+.sheet-title{font:700 22px 'Playfair Display',serif}
+.sheet-note,.sheet-pack,.b-price,.b-notice{font-family:'DM Sans',sans-serif}
+.b-line{border-color:var(--border)}
+
+/* ---- Pass 3: price lists echo the hero: full-width photo, dark overlay, text and pills on top ---- */
+.band{position:relative;isolation:isolate;overflow:hidden;padding:0;min-height:560px;background:#2a1f0e;display:flex;align-items:flex-end}
+.band>.wrap{width:100%;max-width:none;padding:0;margin:0}
+.band-grid{display:block}
+.band-photo{position:absolute;inset:0;z-index:0;margin:0;border:0;border-radius:0;box-shadow:none}
+.band-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.band-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(35,25,10,.15),rgba(35,25,10,.82))}
+.band-grid>div{position:relative;z-index:2;padding:240px 22px 32px;color:#fff}
+.band h2{font:700 38px/1.1 'Playfair Display',serif;color:#fff}
+.band h2::before{display:none}
+.band p{font:400 16px/1.55 'DM Sans',sans-serif;color:#F7EEDC;margin:12px 0 20px}
+.band .btn-light{background:#8A6B36;border-color:#8A6B36;color:#fff}
+.band .btn-ghost-light{background:transparent;border:2px solid #fff;color:#fff}
+@media (min-width:701px){
+  .band{min-height:620px}
+  .band-grid>div{max-width:var(--page-width);margin:0 auto;padding:300px 24px 48px;box-sizing:content-box}
+  .band h2{font-size:50px}
+  .band p{max-width:560px}
+}
+.lead{font-family:'DM Sans',sans-serif}
+
+/* ---- Pass 4: cake photos fill the frame as uploaded (3:2), no blurred bars ---- */
+.card-photo{aspect-ratio:3/2;border-radius:8px;background:#EFE4CF}
+.stage-photo-bg{display:none!important}
+.stage-photo{padding:0;object-fit:cover;object-position:center}
+.stage .stage-floor,.stage .stage-shadow{display:none}
+.stage-cake{padding:6px;object-fit:contain}
+.stage-logo{width:auto;height:70%;max-width:70%}
+.sheet-photo{aspect-ratio:3/2;height:auto;border-radius:12px}
+.sheet-photo .stage-photo{object-fit:cover;padding:0}
+@media (max-width:700px){
+  .card-photo{aspect-ratio:3/2}
+  .sheet-photo{aspect-ratio:3/2;height:auto}
+}
+
+/* ---- Pass 5: plainer, lighter writing (spaced capitals, thin serif), as in the approved top ---- */
+.site-header::before{content:"Parve & dairy cakes and pastries";font:500 13px 'Cormorant Garamond',serif;font-style:normal;text-transform:uppercase;letter-spacing:.2em;padding:8px 10px}
+.hero-text{text-align:center}
+.hero-text h1{font:500 38px/1.15 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.07em;color:#fff;text-shadow:0 1px 14px rgba(25,15,5,.45)}
+.lead{font:500 19px/1.45 'Cormorant Garamond',serif;color:#FFF8EA;text-shadow:0 1px 10px rgba(25,15,5,.45);margin:14px auto 22px}
+.hero-text .actions{justify-content:center}
+.btn,.tab,.add-btn,.sheet-footer .secondary,.primary,#basket-bar{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600}
+.hero .btn{min-height:50px}
+.hero-stage::after{background:linear-gradient(180deg,rgba(35,25,10,.2),rgba(35,25,10,.85))}
+.sec-head h2,.section h2,.band h2,.sheet-title{font:500 30px/1.2 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.07em}
+.sec-head h2,.section h2{color:var(--ink)}
+.band h2{color:#fff}
+.band-grid>div{text-align:center}
+.band .actions{justify-content:center}
+.band p{font:500 19px/1.45 'Cormorant Garamond',serif;color:#FFF8EA}
+.sec-head p{font:500 18px/1.45 'Cormorant Garamond',serif}
+.sec-head h2::before{font-family:'DM Sans',sans-serif}
+.foot-bottom,.col a{font-family:'DM Sans',sans-serif}
+.footer-word{font:600 22px 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.1em}
+@media (min-width:701px){.hero-text h1,.band h2{font-size:52px}.hero-text,.band-grid>div{text-align:center}.hero-text h1,.lead{margin-inline:auto}}
+.add-btn{letter-spacing:.06em;font-size:11px;padding:0 12px;white-space:nowrap;gap:3px}
+
+/* ---- Pass 6: soft cake photo behind the cake list ---- */
+.section.products{background:linear-gradient(rgba(250,246,238,.78),rgba(250,246,238,.84)),url("images/photo/parve-p2-1.jpg") center top/cover no-repeat}
