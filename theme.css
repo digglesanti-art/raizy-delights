@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
 /* Raizy Delight's: photo-hero layout with ivory and antique gold colours.
    Loaded after style.css. Layout and content are unchanged. */
 :root{
@@ -110,3 +111,69 @@ body::before,body::after{display:none!important}
 
 /* Code screen */
 #gate{background:#FAF6EE!important}
+
+/* ---- Pass 2: match the reference bakery's page style (general style only) ---- */
+:root{--body-font:'DM Sans','Montserrat',Arial,sans-serif}
+body{font-family:'DM Sans',Arial,sans-serif}
+.btn,.tab,#basket-bar,.primary,.sheet-footer .secondary,.card-price{font-family:'DM Sans',Arial,sans-serif}
+.site-header{position:sticky;top:0;background:rgba(250,246,238,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+
+/* Section headings: small gold label, big bold serif title */
+.section.products > .wrap > .sec-head{display:block!important;margin:0 0 20px}
+.section.products{padding-top:44px;padding-bottom:56px}
+.sec-head h2,.section h2{font:700 32px/1.15 'Playfair Display',serif;color:var(--ink);letter-spacing:0}
+.sec-head h2::before{display:block;margin-bottom:10px;color:#8A6B36;font:700 12px 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase}
+#products-title::before{content:"Our selection"}
+#how-title::before{content:"Step by step"}
+.sec-head p{color:var(--taupe);font:400 15px/1.6 'DM Sans',sans-serif;max-width:none}
+
+/* Cards: white, thin border, rounded, serif title, soft text */
+.section.products .grid{gap:14px;align-items:stretch}
+.card{display:flex;flex-direction:column}
+.card-body{flex:1;display:flex;flex-direction:column}
+.card-actions{margin-top:auto;padding-top:6px}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:none;padding:8px}
+.card:hover{border:1px solid var(--gold);box-shadow:none}
+.card-photo{border-radius:8px}
+.card-body{padding:10px 4px 6px}
+.card-name{font:700 18px/1.2 'Playfair Display',serif;color:var(--ink)}
+.card-price{font:600 15px 'DM Sans',sans-serif;color:#8A6B36}
+.card-note{font:400 13px/1.5 'DM Sans',sans-serif;color:var(--taupe)}
+.add-btn{gap:4px;display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 16px;border:1.5px solid #8A6B36;border-radius:40px;color:#8A6B36;background:transparent;font:700 13px 'DM Sans',sans-serif;text-decoration:none}
+.custom{border-radius:12px;padding:22px;background:#fff}
+.custom h3{font:700 22px 'Playfair Display',serif}
+
+/* How it works: bordered cards like the reference */
+.section.alt{background:#FAF6EE;border-block:1px solid var(--border);padding-block:56px}
+.step-item{background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:none;padding:22px}
+.step-item h3{font:700 21px 'Playfair Display',serif}
+.step-item p{font:400 14px/1.7 'DM Sans',sans-serif;color:var(--taupe)}
+.step-n{width:38px;height:38px;font:700 16px 'Playfair Display',serif}
+
+/* Price lists: solid gold band, big serif heading */
+.band{padding-block:56px;background:#8A6B36}
+.band h2{font:700 32px/1.15 'Playfair Display',serif;color:#fff}
+.band h2::before{color:#F3E3BE}
+.band p{font:400 15px/1.7 'DM Sans',sans-serif;color:rgba(255,255,255,.9)}
+.band-photo{border-radius:12px;border:1px solid rgba(255,255,255,.35);box-shadow:none}
+.band .actions{margin-top:20px}
+
+/* Footer: centered like the reference */
+.site-footer{background:#FAF6EE;text-align:center;padding:48px 0 22px}
+.foot{display:block}
+.foot>div:first-child{margin-bottom:26px}
+.footer-logo{margin:0 auto 10px;width:56px}
+.footer-word{font:700 22px 'Playfair Display',serif;color:var(--ink)}
+.tag{color:var(--taupe);font:400 14px 'DM Sans',sans-serif}
+.foot .col{margin:0 0 22px}
+.col h2{font:700 12px 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8A6B36;margin:0 0 10px}
+.col h2::before{display:none}
+.col a{font:500 15px 'DM Sans',sans-serif;color:var(--ink)}
+.foot-bottom{justify-content:center;flex-direction:column;gap:6px;border-top:1px solid var(--border);padding-top:18px;color:var(--taupe);font:400 13px 'DM Sans',sans-serif}
+.foot-bottom a{color:#8A6B36;font-weight:600}
+
+/* Sheets */
+.sheet-photo{border-radius:12px}
+.sheet-title{font:700 22px 'Playfair Display',serif}
+.sheet-note,.sheet-pack,.b-price,.b-notice{font-family:'DM Sans',sans-serif}
+.b-line{border-color:var(--border)}
