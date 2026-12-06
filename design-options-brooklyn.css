@@ -1,0 +1,169 @@
+/* Brooklyn-inspired options F..J */
+
+/* Option F: Navy gift shop */
+html.opt-f {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#fff}
+.site-header::before{content:"Parve & dairy cakes and pastries";display:block;background:#EFEDE8;color:#111;font:500 12px 'Montserrat',sans-serif;text-align:center;padding:7px;letter-spacing:.08em;text-transform:uppercase}
+.site-header{background:#fff;border:0}
+.hero{width:100%;max-width:none;padding:0;gap:0;display:flex;flex-direction:column;margin:0}
+.hero-stage{order:-1;aspect-ratio:4/3;border-radius:0;border:0;padding:0;box-shadow:none;background:none}
+.hero-stage *{border-radius:0}
+.hs-slide{inset:0}
+.hero-text{max-width:none;background:#0A1A3A;padding:28px 20px 32px;text-align:center}
+.hero-text h1{font:800 34px/1.06 'Montserrat',sans-serif;color:#3BB8FF;text-transform:uppercase;letter-spacing:0;max-width:none}
+.hero-text h1::first-line{color:#fff}
+.lead{font:italic 500 18px/1.55 'Playfair Display',serif;color:#8FD3FF;max-width:none;margin:14px 0 20px}
+.actions{justify-content:center;flex-direction:column}
+.actions .btn{width:100%;flex:none}
+.btn{border-radius:0;font:800 13px 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:.12em;min-height:54px}
+.btn-primary{background:#3BB8FF;border-color:#3BB8FF;color:#0A1A3A}
+.btn-outline{background:transparent;border:2px solid #fff;color:#fff}
+.tabs{gap:8px}
+.tab{border-radius:0;border:2px solid #0A1A3A;background:#fff;color:#0A1A3A;font:800 13px 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:.1em}
+.tab.active{background:#0A1A3A;color:#fff}
+.card{border-radius:0;border:1px solid #DAD7D0;box-shadow:none;background:#fff}
+.card-name{font:700 15px/1.2 'Montserrat',sans-serif;color:#0A1A3A}
+.card-price{font:700 15px 'Montserrat',sans-serif;color:#0A1A3A}
+.add-btn{color:#0A1A3A;border-bottom:2px solid #3BB8FF;font-weight:700}
+#basket-bar{border-radius:0;background:#0A1A3A;font:800 13px 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:.1em}
+}
+
+/* Option G: Pink pop-up */
+html.opt-g {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#fff}
+.site-header::before{content:"Order by email, straight from your basket";display:block;background:#C4161C;color:#fff;font:500 12px 'Montserrat',sans-serif;text-align:center;padding:8px}
+.site-header{background:#fff;border:0}
+.hero{width:100%;max-width:none;margin:0;background:#FBB6CB;padding:26px 18px 26px;gap:20px;display:flex;flex-direction:column}
+.hero-text h1{font:400 58px/.95 'Bebas Neue',sans-serif;color:#2B2523;text-transform:uppercase;letter-spacing:.5px;max-width:none}
+.lead{font:500 15px/1.5 'Montserrat',sans-serif;color:#2B2523;max-width:none;margin:12px 0 18px}
+.btn{border-radius:40px;font:600 14px 'Montserrat',sans-serif;min-height:48px}
+.btn-primary{background:#C4161C;border-color:#C4161C;color:#fff}
+.btn-outline{background:transparent;border:2px solid #2B2523;color:#2B2523}
+.hero-stage{border-radius:16px;border:0;padding:0;box-shadow:none;aspect-ratio:1/1;background:none}
+.hero-stage *{border-radius:16px}
+.hs-slide{inset:0}
+.tab{border-radius:40px;border:0;background:#F2E3E8;color:#2B2523;font:600 15px 'Montserrat',sans-serif}
+.tab.active{background:#C4161C;color:#fff}
+.card{border-radius:18px;border:0;background:#fff;box-shadow:0 4px 16px rgba(43,37,35,.14)}
+.card-name{font:700 15px/1.2 'Montserrat',sans-serif;color:#2B2523}
+.card-price{font:700 15px 'Montserrat',sans-serif;color:#C4161C}
+.add-btn{color:#C4161C;border-color:#C4161C;font-weight:700}
+#basket-bar{border-radius:40px;background:#C4161C;font:700 15px 'Montserrat',sans-serif}
+}
+
+/* Option H: Olive cafe with swipe rows */
+html.opt-h {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#F7F3EA}
+.site-header{background:#F7F3EA;border:0}
+.hero{width:100%;max-width:none;margin:0;padding:0;gap:0;display:flex;flex-direction:column}
+.hero-text{max-width:none;background:#4E5A2D;color:#F7F3EA;padding:26px 20px 70px;border-radius:0 0 28px 28px}
+.hero-text h1{font:italic 600 38px/1.08 'Playfair Display',serif;color:#F7F3EA;letter-spacing:0;max-width:none}
+.hero-text h1::first-line{font-style:normal;font-weight:700}
+.lead{font:500 15px/1.55 'Montserrat',sans-serif;color:#E7E3CF;max-width:none;margin:12px 0 18px}
+.btn{border-radius:40px;font:700 14px 'Montserrat',sans-serif}
+.btn-primary{background:#A8D86B;border-color:#A8D86B;color:#27300F}
+.btn-outline{background:transparent;border:2px solid #F7F3EA;color:#F7F3EA}
+.hero-stage{margin:-52px 16px 0;width:auto;border-radius:24px;border:0;padding:0;aspect-ratio:4/3;box-shadow:0 10px 24px rgba(30,40,10,.28);z-index:5}
+.hero-stage *{border-radius:24px}
+.hs-slide{inset:0}
+.tabs{background:#E9E3D3;border-radius:40px;padding:4px;gap:4px;max-width:340px;margin-inline:auto}
+.tab{flex:1;border-radius:40px;border:0;background:transparent;color:#4E5A2D;font:700 15px 'Montserrat',sans-serif}
+.tab.active{background:#A8D86B;color:#27300F}
+.grid{display:grid!important;grid-auto-flow:column;grid-template-rows:auto auto;grid-template-columns:none!important;grid-auto-columns:56%;overflow-x:auto;gap:12px;padding-bottom:10px;scroll-snap-type:x mandatory}
+.grid>*{scroll-snap-align:start}
+.custom-wrap{display:none!important}
+.card{border-radius:18px;border:0;background:#fff;box-shadow:none}
+.card-name{font:700 15px/1.2 'Montserrat',sans-serif;color:#27300F}
+.card-price{font:600 14px 'Montserrat',sans-serif;color:#4E5A2D}
+.add-btn{color:#4E5A2D;border-color:#A8D86B;font-weight:700}
+#basket-bar{border-radius:40px;background:#111;font:700 15px 'Montserrat',sans-serif}
+}
+
+/* Option I: Classic centered serif */
+html.opt-i {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#fff}
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.hero{width:100%;max-width:none;margin:0;padding:0;gap:0;display:flex;flex-direction:column}
+.hero-stage{order:-1;aspect-ratio:1/1;border-radius:0;border:0;padding:0;box-shadow:none;background:none}
+.hero-stage *{border-radius:0}
+.hs-slide{inset:0}
+.hero-text{max-width:none;padding:26px 22px 8px;text-align:center}
+.hero-text h1{font:700 30px/1.2 'Playfair Display',serif;color:#111;text-align:center;letter-spacing:0;max-width:none}
+.lead{font:400 15px/1.55 'Montserrat',sans-serif;color:#333;max-width:none;text-align:center;margin:12px 0 20px}
+.actions{flex-direction:column}
+.actions .btn{width:100%;flex:none}
+.btn{border-radius:0;font:600 14px 'Montserrat',sans-serif;min-height:50px}
+.btn-primary{background:#111;border-color:#111}
+.btn-outline{background:#fff;border:1.5px solid #111;color:#111}
+.tabs{justify-content:center;gap:28px;border-bottom:1px solid #eee}
+.tab{background:none;border:0;border-radius:0;font:700 18px 'Playfair Display',serif;color:#999;padding:10px 2px}
+.tab.active{color:#111;border-bottom:2px solid #111;background:none}
+.card{border:0;background:none;box-shadow:none;border-radius:0;text-align:center}
+.card-photo{border-radius:0}
+.card-top{align-items:center!important}
+.card-name{font:700 17px/1.2 'Playfair Display',serif;color:#111}
+.card-price{font:500 15px 'Montserrat',sans-serif;color:#333}
+.add-btn{display:block;background:#111;color:#fff;border:0;padding:10px;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+#basket-bar{border-radius:0;background:#111;font:600 14px 'Montserrat',sans-serif}
+}
+
+/* Option J: Burgundy photo hero */
+html.opt-j {
+.hero::before{background:none!important}.hero::after{display:none!important}.hero-text h1::after{display:none!important}
+.hero .favs,.hero .hero-note{display:none!important}
+body::before,body::after{display:none!important}
+.hs-blob,.hs-glow,.hs-shadow,.hs-chip,.hs-dots{display:none!important}
+.hs-slide:not(.hs-1){display:none!important}
+.hs-1{opacity:1!important;visibility:visible!important}
+.hs-cake{object-fit:cover;padding:0}
+body{background:#FBF3E6}
+.site-header::before{content:"Raizy Delight's";display:block;background:#7A1624;color:#F7E6C8;font:italic 600 14px 'Playfair Display',serif;text-align:center;padding:7px;letter-spacing:.08em}
+.site-header{background:#FBF3E6;border:0}
+.hero{position:relative;width:100%;max-width:none;margin:0;padding:0;display:block;min-height:560px;overflow:hidden}
+.hero-stage{position:absolute;inset:0;aspect-ratio:auto;width:100%;height:100%;border-radius:0;border:0;padding:0;box-shadow:none;background:#2a1010}
+.hero-stage *{border-radius:0}
+.hs-slide{inset:0}
+.hero-stage::after{content:"";position:absolute;inset:0;z-index:9;background:linear-gradient(180deg,rgba(30,8,10,.15),rgba(30,8,10,.78));pointer-events:none}
+.hero-text{position:relative;z-index:10;max-width:none;padding:230px 22px 30px;color:#fff}
+.hero-text h1{font:700 38px/1.1 'Playfair Display',serif;color:#fff;letter-spacing:0;max-width:none}
+.lead{font:400 16px/1.55 'Montserrat',sans-serif;color:#F4E8D8;max-width:none;margin:12px 0 20px}
+.btn{border-radius:40px;font:700 14px 'Montserrat',sans-serif}
+.btn-primary{background:#B3263A;border-color:#B3263A;color:#fff}
+.btn-outline{background:transparent;border:2px solid #fff;color:#fff}
+.tabs{gap:8px}
+.tab{border-radius:40px;border:1.5px solid #7A1624;background:transparent;color:#7A1624;font:700 14px 'Montserrat',sans-serif}
+.tab.active{background:#7A1624;color:#fff}
+.card{border-radius:14px;border:0;background:#fff;box-shadow:0 2px 10px rgba(80,30,20,.12)}
+.card-name{font:700 17px/1.2 'Playfair Display',serif;color:#3A1A14}
+.card-price{font:600 15px 'Montserrat',sans-serif;color:#7A1624}
+.add-btn{color:#7A1624;border-color:#B3263A;font-weight:700}
+#basket-bar{border-radius:40px;background:#7A1624;font:700 15px 'Montserrat',sans-serif}
+}
