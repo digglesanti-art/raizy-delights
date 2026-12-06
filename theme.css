@@ -212,3 +212,25 @@ body{font-family:'DM Sans',Arial,sans-serif}
   .card-photo{aspect-ratio:3/2}
   .sheet-photo{aspect-ratio:3/2;height:auto}
 }
+
+/* ---- Pass 5: plainer, lighter writing (spaced capitals, thin serif), as in the approved top ---- */
+.site-header::before{content:"Parve & dairy cakes and pastries";font:500 13px 'Cormorant Garamond',serif;font-style:normal;text-transform:uppercase;letter-spacing:.2em;padding:8px 10px}
+.hero-text{text-align:center}
+.hero-text h1{font:500 38px/1.15 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.07em;color:#fff;text-shadow:0 1px 14px rgba(25,15,5,.45)}
+.lead{font:500 19px/1.45 'Cormorant Garamond',serif;color:#FFF8EA;text-shadow:0 1px 10px rgba(25,15,5,.45);margin:14px auto 22px}
+.hero-text .actions{justify-content:center}
+.btn,.tab,.add-btn,.sheet-footer .secondary,.primary,#basket-bar{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600}
+.hero .btn{min-height:50px}
+.hero-stage::after{background:linear-gradient(180deg,rgba(35,25,10,.2),rgba(35,25,10,.85))}
+.sec-head h2,.section h2,.band h2,.sheet-title{font:500 30px/1.2 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.07em}
+.sec-head h2,.section h2{color:var(--ink)}
+.band h2{color:#fff}
+.band-grid>div{text-align:center}
+.band .actions{justify-content:center}
+.band p{font:500 19px/1.45 'Cormorant Garamond',serif;color:#FFF8EA}
+.sec-head p{font:500 18px/1.45 'Cormorant Garamond',serif}
+.sec-head h2::before{font-family:'DM Sans',sans-serif}
+.foot-bottom,.col a{font-family:'DM Sans',sans-serif}
+.footer-word{font:600 22px 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:.1em}
+@media (min-width:701px){.hero-text h1,.band h2{font-size:52px}.hero-text,.band-grid>div{text-align:center}.hero-text h1,.lead{margin-inline:auto}}
+.add-btn{letter-spacing:.06em;font-size:11px;padding:0 12px;white-space:nowrap;gap:3px}
