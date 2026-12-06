@@ -211,17 +211,18 @@ if (menuBtn && mobileNav) {
 }
 if (location.hash==="#dairy") activate("dairy");
 
-/* Splash */
-try {
-  if (sessionStorage.getItem("splash-seen")) {
-    document.getElementById("splash")?.remove();
-  } else {
+/* Splash: intro animation, tap to skip */
+(function(){
+  const sp=document.getElementById("splash");
+  if(!sp) return;
+  const end=()=>{ if(!sp.isConnected) return; sp.classList.add("out"); setTimeout(()=>sp.remove(),450); };
+  try {
+    if (sessionStorage.getItem("splash-seen")) { sp.remove(); return; }
     sessionStorage.setItem("splash-seen","1");
-    setTimeout(()=>document.getElementById("splash")?.remove(),2200);
-  }
-} catch (_) {
-  document.getElementById("splash")?.remove();
-}
+  } catch (_) { sp.remove(); return; }
+  sp.addEventListener("click",end);
+  setTimeout(end,3000);
+})();
 
 /* Ordering */
 const ORDER_EMAIL = "raizy.freund97@gmail.com";
@@ -466,6 +467,7 @@ function openBasket() {
         <p class="b-notice">${ORDER_NOTICE}</p>
       </div>
       <div class="sheet-footer">
+        <button class="secondary" id="copy-btn" type="button">Copy order summary</button>
         <button class="primary" id="send-btn" type="button">Send order by email · ${fmt(cartTotal())}</button>
       </div>`;
     const nameInput=basketSheet.querySelector("#b-name");
@@ -496,6 +498,7 @@ function openBasket() {
       }));
     });
     basketSheet.querySelector("#send-btn").addEventListener("click",sendOrder);
+    basketSheet.querySelector("#copy-btn").addEventListener("click",copyOrder);
     wireClose(basketSheet);
   };
 
@@ -503,24 +506,41 @@ function openBasket() {
   openOverlay(basketSheet);
 }
 
-function sendOrder() {
+function orderSummary() {
   const name=(basketSheet.querySelector("#b-name")?.value||"").trim();
   const request=(basketSheet.querySelector("#b-request")?.value||"").trim();
   const lines=[...cart.values()].map(({item,qty})=>{
     const unit=unitInfo(item);
     return `${qty} x ${item.name} (${showPrice(item.price)}) - ${fmt(unit.amt*qty)}`;
   });
-  const body=
-    "New order - Raizy Delight's\n\n"+
+  return "New order - Raizy Delight's\n\n"+
     lines.join("\n")+
     "\n\nTotal: "+fmt(cartTotal())+
     (name?"\n\nName: "+name:"")+
     (request?"\n\nOwn request: "+request:"")+
     "\n\n("+ORDER_NOTICE+")";
+}
+
+function sendOrder() {
+  const body=orderSummary();
   toast("Your email app will open with the order ready - tap Send. The order is only confirmed once we reply.");
   window.location.href="mailto:"+ORDER_EMAIL+
     "?subject="+encodeURIComponent("Cake order - Raizy Delight's")+
     "&body="+encodeURIComponent(body);
+}
+
+function copyOrder() {
+  const text=orderSummary();
+  const done=()=>toast("Order summary copied.");
+  const fallback=()=>{
+    const t=document.createElement("textarea");
+    t.value=text; t.setAttribute("readonly",""); t.style.cssText="position:fixed;left:-9999px;top:0";
+    document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); done(); } catch (_) { toast("Could not copy. Please use Send order by email."); }
+    t.remove();
+  };
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done,fallback);
+  else fallback();
 }
 
 /* Toast message */
