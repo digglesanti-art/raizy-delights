@@ -860,19 +860,13 @@ html { overflow-x: clip; }
 
 
 
-/* v6 intro animation + copy button */
-#splash{transition:opacity .45s ease;cursor:pointer;overflow:hidden}
-#splash.out{opacity:0;pointer-events:none}
-#splash::before{content:"";position:absolute;width:140vmax;height:140vmax;left:50%;top:50%;margin:-70vmax 0 0 -70vmax;background:conic-gradient(from 0deg,#FBF5EC,#F6DCCB,#FBF5EC,#F3E2C4,#FBF5EC);opacity:.8;animation:rd-spin 3s linear infinite}
-.splash-inner{position:relative;z-index:1}
-.splash-logo{width:96px;animation:rd-pop .9s cubic-bezier(.2,1.4,.4,1) both}
-.splash-words{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:14px}
-.splash-words .w1,.splash-words .w2{display:block;font-weight:700;letter-spacing:.04em;opacity:0;animation:rd-rise .7s cubic-bezier(.2,.9,.3,1) forwards}
-.splash-words .w1{font-size:44px;animation-delay:.5s}
-.splash-words .w2{font-size:34px;font-style:italic;animation-delay:.85s}
-@keyframes rd-spin{to{transform:rotate(360deg)}}
-@keyframes rd-pop{0%{transform:scale(.2) rotate(-25deg);opacity:0}100%{transform:none;opacity:1}}
-@keyframes rd-rise{0%{transform:translateY(26px) scale(.9);opacity:0}100%{transform:none;opacity:1}}
-@media (prefers-reduced-motion:reduce){#splash::before,.splash-logo,.splash-words .w1,.splash-words .w2{animation:none;opacity:1}}
-.sheet-footer{display:flex;flex-direction:column;gap:8px}
-.sheet-footer .secondary{width:100%;padding:13px;border:1.5px solid #D4AF7C;border-radius:14px;background:#fff;color:#5B3A1E;font-weight:600;font-size:16px;font-family:inherit;cursor:pointer}
+/* v7 top block: soft cream intro card with gold swoosh (David's ChatGPT design, 2nd version) */
+.intro-card{position:relative;margin:0 0 16px;padding:20px 8px 54px;text-align:center;border-radius:22px;overflow:hidden;
+ background:linear-gradient(180deg,#FFF8EC,#FBEBD3);
+ box-shadow:0 6px 18px rgba(120,80,30,.10),inset 0 0 0 1px rgba(212,175,124,.35)}
+.intro-card::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20400%2060%27%20preserveAspectRatio%3D%27none%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20x2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23E9CFAB%27%2F%3E%3Cstop%20offset%3D%27.5%27%20stop-color%3D%27%23D4AF7C%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23E9CFAB%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%27M0%2038%20C70%208%20130%2058%20210%2034%20S350%202%20400%2026%20L400%2060%20L0%2060Z%27%20fill%3D%27url%28%23g%29%27%20opacity%3D%27.55%27%2F%3E%3Cpath%20d%3D%27M0%2046%20C80%2022%20140%2062%20220%2042%20S360%2014%20400%2036%27%20fill%3D%27none%27%20stroke%3D%27%23C9A063%27%20stroke-width%3D%272.2%27%2F%3E%3Cpath%20d%3D%27M0%2052%20C80%2032%20150%2064%20230%2050%20S360%2028%20400%2044%27%20fill%3D%27none%27%20stroke%3D%27%23D9B97F%27%20stroke-width%3D%271.2%27%20opacity%3D%27.8%27%2F%3E%3C%2Fsvg%3E") center bottom/100% 100% no-repeat}
+.hero-text .intro-card h1{max-width:none;margin:0;color:#5B3A1E;font:700 clamp(28px,9.2vw,40px)/1.1 'Playfair Display',Georgia,serif;letter-spacing:-1.2px;text-align:center}
+.hero-text .intro-card h1::after{content:"";display:block;width:60%;height:2px;margin:12px auto 12px;background:linear-gradient(90deg,transparent,#C9A063 12%,#C9A063 88%,transparent)}
+.intro-card .lead{position:relative;z-index:1;max-width:none;margin:0;color:#2E1A0B;font-size:13px;line-height:1.5;text-align:center}
+.hero-text .actions{flex-wrap:nowrap;gap:10px}
+.hero-text .actions .btn{flex:1 1 0;min-width:0;min-height:52px;padding-inline:8px;font-size:13px;white-space:nowrap}
