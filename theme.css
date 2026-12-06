@@ -198,3 +198,17 @@ body{font-family:'DM Sans',Arial,sans-serif}
   .band p{max-width:560px}
 }
 .lead{font-family:'DM Sans',sans-serif}
+
+/* ---- Pass 4: cake photos fill the frame as uploaded (3:2), no blurred bars ---- */
+.card-photo{aspect-ratio:3/2;border-radius:8px;background:#EFE4CF}
+.stage-photo-bg{display:none!important}
+.stage-photo{padding:0;object-fit:cover;object-position:center}
+.stage .stage-floor,.stage .stage-shadow{display:none}
+.stage-cake{padding:6px;object-fit:contain}
+.stage-logo{width:auto;height:70%;max-width:70%}
+.sheet-photo{aspect-ratio:3/2;height:auto;border-radius:12px}
+.sheet-photo .stage-photo{object-fit:cover;padding:0}
+@media (max-width:700px){
+  .card-photo{aspect-ratio:3/2}
+  .sheet-photo{aspect-ratio:3/2;height:auto}
+}
