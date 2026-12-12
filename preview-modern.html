@@ -1,45 +1,53 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Raizy Delight's — Modern Preview</title>
+<title>Raizy Delight's — New Look Preview</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:"Hanken Grotesk",system-ui,sans-serif;color:#432713;background:#fbf5ec}
-.hero{position:relative;overflow:hidden;padding:72px 24px 56px;text-align:center;background:radial-gradient(900px 500px at 15% -10%,#f3e2c7,transparent),radial-gradient(800px 480px at 90% 0,#f7e8d8,transparent),linear-gradient(180deg,#fdf9f2,#fbf5ec)}
-.hero:before,.hero:after{content:"";position:absolute;border:1px solid #d4af7c66;border-radius:50%;width:520px;height:520px}
-.hero:before{left:-260px;top:-300px}.hero:after{right:-280px;bottom:-340px}
-.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:12px;color:#a97c3f;font-weight:700}
-h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(52px,9vw,96px);line-height:.95;margin:14px 0 8px;color:#5b3a1e}
-h1 em{color:#b98a44}
-.sub{font-size:clamp(16px,2.4vw,20px);color:#7a5a36;margin:0 auto 28px;max-width:560px}
-.cta{display:inline-block;background:#b98a44;color:#fff;text-decoration:none;font-weight:700;padding:16px 34px;border-radius:999px;box-shadow:0 14px 30px #b98a4433}
-.cta.alt{background:transparent;color:#5b3a1e;border:1.5px solid #d4af7c;margin-left:10px;box-shadow:none}
-.cakes{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin:44px auto 0;max-width:760px;color:#a97c3f}
-.cakes figure{margin:0}.cakes svg{width:92px;height:92px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.cakes figcaption{font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;max-width:1100px;margin:0 auto;padding:48px 24px 72px}
-.card{background:#fff;border:1px solid #ecdcc3;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px #5b3a1e14}
-.card img{width:100%;height:260px;object-fit:cover;display:block}
-.card div{padding:18px 20px}.card h2{font-family:"Cormorant Garamond",serif;font-size:28px;margin:0 0 4px;color:#5b3a1e}
-.card p{margin:0;color:#7a5a36}.tag{display:inline-block;background:#f7e8d8;color:#a97c3f;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
-.note{text-align:center;color:#a97c3f;padding:0 24px 56px;font-size:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Hanken Grotesk",system-ui,sans-serif;background:#241408;color:#fff7ea}
+.top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 22px;background:#241408e6;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff1f}
+.logo{font-family:"Cormorant Garamond",serif;font-size:28px}.logo b{color:#e8b96a;font-weight:600}
+.order{background:#e8b96a;color:#241408;border-radius:999px;padding:11px 20px;font-weight:800;text-decoration:none}
+.hero{position:relative;overflow:hidden;padding:64px 22px 0;background:radial-gradient(700px 420px at 85% -10%,#8a5a24,transparent),radial-gradient(600px 400px at -10% 30%,#5b3a1e,transparent)}
+.ring{position:absolute;border:1px solid #e8b96a55;border-radius:50%;width:560px;height:560px;right:-240px;top:-220px}
+.ring2{width:380px;height:380px;right:-150px;top:-130px}
+.kicker{letter-spacing:.34em;text-transform:uppercase;color:#e8b96a;font-weight:800;font-size:12px}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(64px,14vw,132px);line-height:.88;margin:16px 0}
+h1 i{color:#e8b96a}
+.lead{font-size:19px;line-height:1.5;color:#f3dfc2;max-width:520px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 38px}.pill{border:1px solid #e8b96a88;color:#ffe9c4;border-radius:999px;padding:9px 16px;font-weight:700}
+.hero-img{height:52vh;min-height:340px;border-radius:36px 36px 0 0;overflow:hidden;position:relative}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-img:after{content:"Nice cream cakes — parve & dairy";position:absolute;left:20px;bottom:20px;background:#241408cc;backdrop-filter:blur(8px);padding:12px 18px;border-radius:999px;font-weight:800}
+section{padding:56px 22px}.wrap{max-width:1100px;margin:auto}
+h2{font-family:"Cormorant Garamond",serif;font-size:clamp(40px,7vw,64px);font-weight:500;margin:0 0 8px}h2 i{color:#e8b96a}
+.sub{color:#e9d3ae;margin:0 0 30px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff7ea;color:#432713;border-radius:28px;overflow:hidden;box-shadow:0 24px 50px #00000055}
+.card img{width:100%;height:280px;object-fit:cover;display:block}.card div{padding:20px}
+.tag{background:#f1ddba;color:#8a5a24;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:32px;margin:12px 0 4px}.card p{margin:0;color:#7a5a36;line-height:1.45}
+.band{background:#e8b96a;color:#241408;border-radius:36px;padding:42px 30px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.band h2{margin:0}.band a{background:#241408;color:#fff7ea;text-decoration:none;font-weight:800;border-radius:999px;padding:16px 28px}
+footer{padding:34px 22px 110px;text-align:center;color:#c9a876}
+.bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;background:#fff7ea;color:#241408;border-radius:999px;padding:10px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 20px 50px #0009}
+.bar span{font-weight:800;padding-left:16px}.bar a{background:#241408;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 24px}
 </style></head><body>
-<section class="hero">
-<p class="eyebrow">Parve &amp; Dairy</p>
-<h1>Raizy <em>Delight's</em></h1>
-<p class="sub">Nice cream cakes, mousse cakes and cheesecakes. Choose your cakes and send your order by email.</p>
-<a class="cta" href="index.html#lists">Start your order</a><a class="cta alt" href="index.html#price-lists">Price lists</a>
-<div class="cakes" aria-hidden="true">
-<figure><svg viewBox="0 0 100 100"><path d="M25 78h50M30 78V52c0-4 40-4 40 0v26M30 62c8 5 32 5 40 0M50 48c-8-2-10-12-2-16 1 6 6 7 10 5-1 7-3 10-8 11Z"/></svg><figcaption>Cream cake</figcaption></figure>
-<figure><svg viewBox="0 0 100 100"><path d="M22 80h56M28 80V46c0-5 44-5 44 0v34M28 58c10 6 34 6 44 0M28 69c10 6 34 6 44 0M50 42c-7-2-8-11-1-14 1 5 5 6 9 4-1 6-3 9-8 10Z"/></svg><figcaption>Layered</figcaption></figure>
-<figure><svg viewBox="0 0 100 100"><path d="M20 80h60M26 80c0-22 10-38 24-38s24 16 24 38M38 58c6-8 18-8 24 0M50 42c-5-2-5-9 1-11 0 4 3 5 6 4"/></svg><figcaption>Mousse</figcaption></figure>
-<figure><svg viewBox="0 0 100 100"><path d="M18 74 78 40v34H18ZM18 74c20 6 40 6 60 0M78 40c-18 4-38 14-60 34M58 48c4-6 12-7 16-2"/></svg><figcaption>Cheesecake</figcaption></figure>
-</div></section>
-<section class="grid">
-<article class="card"><img src="parve-p2-0.jpg" alt="S'mores Tart"><div><span class="tag">Parve</span><h2>Your real cakes</h2><p>Actual cake pictures unchanged, in modern cards.</p></div></article>
-<article class="card"><img src="dairy-p1-0.jpg" alt="Dairy cream cake"><div><span class="tag">Dairy</span><h2>Cream &amp; gold</h2><p>Clean type, soft shadows, lots of air.</p></div></article>
-<article class="card"><img src="parve-p1-0.jpg" alt="Parve cream cake"><div><span class="tag">Parve</span><h2>Modern, still Raizy</h2><p>Same cakes, new graphic frame around them.</p></div></article>
-</section>
-<p class="note">Preview only — branch muse/modern-cream-cakes. Nothing merged or published.</p>
+<header class="top"><div class="logo">Raizy <b>Delight's</b></div><a class="order" href="index.html#lists">Your order</a></header>
+<div class="hero"><div class="ring"></div><div class="ring ring2"></div>
+<p class="kicker">Parve · Dairy · Cream Cakes</p>
+<h1>Cream cakes,<br><i>beautifully</i><br>simple.</h1>
+<p class="lead">Nice cream cakes, mousse cakes and cheesecakes. Pick your cakes, send the order by email, done.</p>
+<div class="pills"><span class="pill">Parve list</span><span class="pill">Dairy list</span><span class="pill">Order by email</span></div>
+<div class="hero-img"><img src="parve-p2-0.jpg" alt="S'mores Tart"></div></div>
+<section><div class="wrap"><h2>Our <i>cakes</i></h2><p class="sub">Your actual cake pictures, unchanged — in a bold new frame.</p>
+<div class="grid">
+<article class="card"><img src="dairy-p1-0.jpg" alt="Dairy cream cake"><div><span class="tag">Dairy</span><h3>Cream cakes</h3><p>Rich, smooth, made to order.</p></div></article>
+<article class="card"><img src="parve-p1-0.jpg" alt="Parve cream cake"><div><span class="tag">Parve</span><h3>Parve favourites</h3><p>All the cream, parve.</p></div></article>
+<article class="card"><img src="dairy-p2-0.jpg" alt="Dairy cake"><div><span class="tag">Dairy</span><h3>Cheesecakes</h3><p>Classic and baked.</p></div></article>
+</div></div></section>
+<section><div class="wrap band"><h2>Price lists,<br>ready to share.</h2><a href="index.html#price-lists">Download PDFs</a></div></section>
+<footer>Raizy Delight's — preview only, nothing merged or published.</footer>
+<div class="bar"><span>Ready?</span><a href="index.html#lists">Start your order</a></div>
 </body></html>
